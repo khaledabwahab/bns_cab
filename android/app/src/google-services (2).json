@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1092764271646",
+    "project_id": "bns-cab",
+    "storage_bucket": "bns-cab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092764271646:android:da2248b83d96dcc769da0f",
+        "android_client_info": {
+          "package_name": "com.example.bns_cab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAohY4KvifMt1tdTM3gBVmO3VyE-P-zL2w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

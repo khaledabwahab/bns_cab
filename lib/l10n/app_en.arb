@@ -1,0 +1,22 @@
+{
+  "appTitle": "BNS Cab",
+  "login": "Login",
+  "signup": "Sign Up",
+  "email": "Email",
+  "password": "Password",
+  "riderHome": "Rider Home",
+  "driverHome": "Driver Home",
+  "destination": "Destination",
+  "getLocation": "Get Location",
+  "requestRide": "Request Ride",
+  "paymentMethod": "Payment Method",
+  "cash": "Cash",
+  "online": "Online",
+  "save": "Save",
+  "profile": "Profile",
+  "logout": "Logout",
+  "tripHistory": "Trip History",
+  "rateRide": "Rate Ride"
+}
+
+

@@ -1,0 +1,22 @@
+{
+  "appTitle": "بي إن إس كاب",
+  "login": "تسجيل الدخول",
+  "signup": "إنشاء حساب",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "riderHome": "واجهة الراكب",
+  "driverHome": "واجهة السائق",
+  "destination": "الوجهة",
+  "getLocation": "الحصول على الموقع",
+  "requestRide": "طلب رحلة",
+  "paymentMethod": "طريقة الدفع",
+  "cash": "نقدًا",
+  "online": "عبر الإنترنت",
+  "save": "حفظ",
+  "profile": "الملف الشخصي",
+  "logout": "تسجيل الخروج",
+  "tripHistory": "سجل الرحلات",
+  "rateRide": "تقييم الرحلة"
+}
+
+

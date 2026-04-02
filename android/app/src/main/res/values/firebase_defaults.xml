@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="google_app_id" translatable="false">1:1092764271646:android:da2248b83d96dcc769da0f</string>
+    <string name="project_id" translatable="false">bns-cab</string>
+    <string name="default_web_client_id" translatable="false"></string>
+    <string name="gcm_defaultSenderId" translatable="false">1092764271646</string>
+    <string name="firebase_database_url" translatable="false"></string>
+    <string name="google_api_key" translatable="false">AIzaSyAohY4KvifMt1tdTM3gBVmO3VyE-P-zL2w</string>
+</resources>
